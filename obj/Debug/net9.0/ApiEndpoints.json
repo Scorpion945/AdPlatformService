@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "AdPlatformService.Controllers.AdPlatformController",
+    "Method": "SearchPlatforms",
+    "RelativePath": "api/AdPlatform/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "location",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AdPlatformService.Controllers.AdPlatformController",
+    "Method": "UploadData",
+    "RelativePath": "api/AdPlatform/upload",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "platforms",
+        "Type": "System.Collections.Generic.List\u00601[[AdPlatformService.Models.AdPlatform, AdPlatformService, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
